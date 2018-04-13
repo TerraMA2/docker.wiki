@@ -4,6 +4,7 @@
 
 * **<a href="#General">General</a>**
   * **<a href="#GENVolume01">How can I add a volume to an existing Docker container?</a>**
+  * **<a href="#GENProxyServer">How can I configure TerraMA² to run behind a HTTP Server?</a>**
 
 <a name='General'></a>
 ## General
@@ -62,3 +63,7 @@ docker run -d \
            -v ${PWD}/terrama2_geoserver_setenv.sh:/usr/local/tomcat/bin/setenv.sh \
            terrama2/geoserver:2.11
 ```
+<a name='GENProxyServer'></a>
+### How can I configure TerraMA² to run behind a HTTP Server?
+
+Both TerraMA² WebApp and TerraMA² Webmonitor have config files located inside `config` folder. Change `basePath` in `terrama2_webapp.json` and `terrama2_webmonitor.json` and then restart application.
