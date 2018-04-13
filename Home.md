@@ -2,4 +2,6 @@ Welcome to TerraMA² Docker wiki! Here you will find technical documentation abo
 
 ## Useful links
 
+* [[Build]]
+* [[Running]] (under development. Use [README.md](https://github.com/TerraMA2/docker))
 * [[Frequently Asked Questions|FAQ]]
