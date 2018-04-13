@@ -6,6 +6,6 @@ Welcome to TerraMA² Docker wiki! Here you will find technical documentation abo
   * [[Installation]]
   * [[Configuration]]
 * [[Build]]
-* [[Tips]]
-  
+* [[Running]]
+
 * [[Frequently Asked Questions|FAQ]]
