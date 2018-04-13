@@ -44,7 +44,7 @@ docker-compose -p terrama2 stop
 docker-compose -p terrama2 up -d
 ```
 
-If you use [TerraMA² GeoServer](https://hub.docker.com/r/terrama2/geoserver/), you also need to recreate `terrama2_geoserver` container with new volume in order to generate View properly. Use the following directive: 
+If you use [TerraMA² GeoServer](https://hub.docker.com/r/terrama2/geoserver/), you also need to recreate `terrama2_geoserver` container with new volume. Use the following directive: 
 
 ```bash
 # Stop and remove GeoServer container
