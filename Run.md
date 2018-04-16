@@ -75,6 +75,8 @@ In the above command use the password: `mysecretpassword`.
 <a name='ConfiguringTerraMA2'></a>
 ### Configuring
 
+The TerraMA² Docker contains configuration files located in folder `config`. You must edit `terrama2_webapp.json.in` and `terrama2_webapp.json` in order to execute the environment properly.
+
 <a name='RunningTerraMA2'></a>
 ### Running TerraMA²
 
