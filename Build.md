@@ -1,5 +1,3 @@
-# Summary
-
 ## Requirements
 
 - [Docker](https://docs.docker.com/install/)
