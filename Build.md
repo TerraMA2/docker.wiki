@@ -19,7 +19,7 @@ After that, just run script **build-images.sh** to build:
 
 ## Tips
 
-After all commands, you should execute the following commands to keep your docker environment clear:
+After docker build image, it's good practice to execute the following command to keep your docker environment clear:
 
 ```bash
 docker image prune
